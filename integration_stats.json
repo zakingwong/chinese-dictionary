@@ -1,0 +1,12 @@
+{
+  "total_characters": 16142,
+  "total_batches": 17,
+  "batch_size": 1000,
+  "integration_date": "2025-10-15T08:28:51.093Z",
+  "source_files": {
+    "word_count": 16142,
+    "ci_count": 264434,
+    "idiom_count": 30895,
+    "element_count": 6332
+  }
+}
